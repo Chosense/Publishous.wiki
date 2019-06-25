@@ -11,9 +11,9 @@ The source code is structured into the following different types of source code 
 
 - [Main Integration Branch](#main-integration-branch)
 - [Development Branch](#development-branch)
-- [Exploratory Branch]()
-- [Release Branch]()
-- [Bug Fix Branch]()
+- [Exploratory Branch](#exploratory-branch)
+- [Release Branch](#release-branch)
+- [Bug Fix Branch](#bug-fix-branch)
 
 To group different kinds of branches together, we leverage the fact that branch names in Git can contain forward slashes (`"/"`), and Azure DevOps will treat anything up to a forward slash as a folder. Prefixing a branch name with the branch type and a forward slash conveniently puts the same type of branches in the same folder in Azure DevOps.
 
@@ -29,7 +29,7 @@ The topic name is usually created from the title of the associated work item, wh
 
 A development branch can be linked either to a **Feature**, **User Story** or **Task**.
 
-When the work in a development branch is completed, it should be integrated with the default branch `master`. This is done using Pull Requests, as described below.
+When the work in a development branch is completed, it should be integrated with the default branch `master`. This is done using Pull Requests, [as described below](#pull-requests-into-master).
 
 
 ### Exploratory Branch
