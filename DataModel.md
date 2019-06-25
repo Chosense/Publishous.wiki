@@ -18,8 +18,8 @@ Each vertex stored in the Publishous database can contain the following common p
 Vertices
 --------
 The Publishous data model defines the following vertex model classes. The outgoing edges from each vertex is documented with the vertex.
-- [Site](Site.md)
-- [Page](Page.md)
-- [Content Block](ContentBlock.md)
-- [Blob](Blob.md)
-- [User Profile](UserProfile.md)
+- [Site](Site)
+- [Page](Page)
+- [Content Block](ContentBlock)
+- [Blob](Blob)
+- [User Profile](UserProfile)
