@@ -9,11 +9,11 @@ Branch Types
 ------------
 The source code is structured into the following different types of source code branches.
 
-- [Main Integration Branch](BranchingStrategy#main-integration-branch)
-- Development Branch
-- Exploratory Branch
-- Release Branch
-- Bug Fix Branch
+- [Main Integration Branch](#main-integration-branch)
+- [Development Branch](#development-branch)
+- [Exploratory Branch]()
+- [Release Branch]()
+- [Bug Fix Branch]()
 
 To group different kinds of branches together, we leverage the fact that branch names in Git can contain forward slashes (`"/"`), and Azure DevOps will treat anything up to a forward slash as a folder. Prefixing a branch name with the branch type and a forward slash conveniently puts the same type of branches in the same folder in Azure DevOps.
 
