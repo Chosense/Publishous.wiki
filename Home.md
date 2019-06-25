@@ -18,7 +18,7 @@ The following high-level features are the main drivers for the architecture of P
 - **Extensibility** - Extend Publishous with custom data structures and relations to better suit your particular needs.
 
 
-[Building Blocks](/BuildingBlocks)
+[Building Blocks](BuildingBlocks.md)
 ===============
 
 Publishous is built with the following main elements.
