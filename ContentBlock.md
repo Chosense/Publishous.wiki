@@ -1,7 +1,7 @@
 Content Block
 =============
 
-A Content Block represents a piece of content on a [Page](Page.md).
+A Content Block represents a piece of content on a [Page].
 
 
 Common Properties
