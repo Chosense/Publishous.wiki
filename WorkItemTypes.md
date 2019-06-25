@@ -14,7 +14,7 @@ Features represents functionality that supplies added value to the product and i
 
 User Story
 ----------
-Features are broken down into user stories. A user story might not add value to the product, but it represents production ready code. If features need to be integrated into the default `master` branch, they can be pull requested also at a user story level. For details on how pull requests are used, see [Branching Strategy](BranchingStrategy.md).
+Features are broken down into user stories. A user story might not add value to the product, but it represents production ready code. If features need to be integrated into the default `master` branch, they can be pull requested also at a user story level. For details on how pull requests are used, see [Branching Strategy](BranchingStrategy).
 
 Task
 ----
