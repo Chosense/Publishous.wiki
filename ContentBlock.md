@@ -9,7 +9,7 @@ Common Properties
 A ContentBlock uses the following common properties.
 
 - `Key:string` - The key that identifies the type of the content. Can be a MIME type or a type name.
-- `Partition:string` - The partition the content block will be stored in. Defaults to the [Page](Page.md) the content block is associated with.
+- `Partition:string` - The partition the content block will be stored in. Defaults to the [Page](Page) the content block is associated with.
 
 
 Additional Properties
