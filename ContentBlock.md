@@ -1,7 +1,7 @@
 Content Block
 =============
 
-A Content Block represents a piece of content on a [Page](/BuildingBlocks/Storage/DataModel/Page).
+A Content Block represents a piece of content on a [Page](Page.md).
 
 
 Common Properties
