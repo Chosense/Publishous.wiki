@@ -24,8 +24,8 @@ Edges
 -----
 A Site defines the following outgoing edges.
 
-- Contains -> [Site](Site.md) - Links a site to its child sites. A site can have any number of child sites.
-- Contains -> [Page](Page.md) - Links the site to all pages that are contained on the site.
-- DefaultPage -> [Page](Page.md) - A link to the page that is displayed as the default page for the site.
+- Contains -> [Site](Site) - Links a site to its child sites. A site can have any number of child sites.
+- Contains -> [Page](Page) - Links the site to all pages that are contained on the site.
+- DefaultPage -> [Page](Page) - A link to the page that is displayed as the default page for the site.
 
 
