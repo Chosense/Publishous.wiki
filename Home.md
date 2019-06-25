@@ -23,14 +23,14 @@ Building Blocks
 
 Publishous is built with the following main elements.
 
-- [**Publishous.Client**](Client.md) - A class library written for .NET Standard that you use in your application to work with data through *Publishous.API*.
-- [**PublishousJS**](JSLib.md) - A JavaScript variant to *Publishous.Client*.
-- [**Publishous CLI**](CLI.md) - A PowerShell module that facilitates content management automation and scripting.
-- [**Publishous API**](API.md) - A REST API that handles authorization and  provides access to the data stored in the data storage.
-- [**Publishous Storage**](Storage.md) - The storage that contains the content stored in *Publishous*.
+- [**Publishous.Client**](Client) - A class library written for .NET Standard that you use in your application to work with data through *Publishous.API*.
+- [**PublishousJS**](JSLib) - A JavaScript variant to *Publishous.Client*.
+- [**Publishous CLI**](CLI) - A PowerShell module that facilitates content management automation and scripting.
+- [**Publishous API**](API) - A REST API that handles authorization and  provides access to the data stored in the data storage.
+- [**Publishous Storage**](Storage) - The storage that contains the content stored in *Publishous*.
 
 
 Development Practices
 =====================
 
-The development efforts of Publishous adopt the practices outlined in [this documentation](DevPractices.md).
+The development efforts of Publishous adopt the practices outlined in [this documentation](DevPractices).
