@@ -11,8 +11,11 @@ The source code is structured into the following different types of source code 
 
 - Main Integration Branch
 - Development Branch
+- Exploratory Branch
 - Release Branch
 - Bug Fix Branch
+
+To group different kinds of branches together, we leverage the fact that branch names in Git can contain forward slashes (`"/"`), and Azure DevOps will treat anything up to a forward slash as a folder. Prefixing a branch name with the branch type and a forward slash conveniently puts the same type of branches in the same folder in Azure DevOps.
 
 
 ### Main Integration Branch
@@ -20,21 +23,31 @@ All branches are created off of this main integration branch, `master`. This bra
 
 
 ### Development Branch
-Each new feature or piece of functionality is created in a separate development branch. Development branches are placed in the `topic` folder, for instance `topic/<topic name>`. Development branches are always linked to the work item describing the work to be done in that development branch.
+Each new feature or piece of functionality is created in a separate development branch. Development branches are prefixed with `topic/`, for instance `topic/<work-item-id>-<topic-name>`. Development branches are always linked to the work item describing the work to be done in that development branch.
 
-The topic name should be prefixed with the ID of the work item linked to the development branch. For instance, the development branch linked to a feature (ID: 437) that describes versioning, could be `topic/437-versioning`.
+The topic name is usually created from the title of the associated work item, where spaces are replaced with dashes (`"-"`). For instance, the development branch linked to a feature (ID: 437) that describes versioning, could be `topic/437-versioning`.
 
 A development branch can be linked either to a **Feature**, **User Story** or **Task**.
 
 When the work in a development branch is completed, it should be integrated with the default branch `master`. This is done using Pull Requests, as described below.
 
 
+### Exploratory Branch
+Sometimes we may want to experiment with something, and explore different possibilities before writing something down as [features, user stories and tasks](WorkItemTypes). This is where we use *exploratory branches*. Exploratory branches are prefixed with `explore/`, for instance `explore/<branch-name>`.
+
+The branch name can be anything that makes sense for the exploratory work. Since exploratory branches are not linked to work items, the branch name is not prefixed with a work item ID.
+
+In case the exploratory work performed in an exploratory branch leads to an actual feature being planned and implemented, the exploratory branch can be branched to a development branch, and linked to the work item describing the development work, which was based on the exploratory branch.
+
+Before creating the development branch, make sure that the latest changes from `master` have been merged into the exploratory branch.
+
+
 ### Release Branch
-Release branch description coming...
+Coming...
 
 
 ### Bug Fix Branch
-Bug fix branch description coming...
+Coming...
 
 
 Pull Requests Into `master`
