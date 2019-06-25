@@ -9,7 +9,7 @@ Branch Types
 ------------
 The source code is structured into the following different types of source code branches.
 
-- Main Integration Branch
+- [Main Integration Branch](BranchingStrategy#main-integration-branch)
 - Development Branch
 - Exploratory Branch
 - Release Branch
