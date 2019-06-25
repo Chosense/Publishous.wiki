@@ -3,8 +3,8 @@ Development Practices
 
 This document outlines the development practices adopted in the development work of Publishous.
 
-- [Branching Strategy](BranchingStrategy.md) - How source code branches are created and used.
-- [Work Item Types](WorkItemTypes.md) - How different work items types are used when developing Publishous.
+- [Branching Strategy](BranchingStrategy) - How source code branches are created and used.
+- [Work Item Types](WorkItemTypes) - How different work items types are used when developing Publishous.
 
 
 Additional Guidance
