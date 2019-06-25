@@ -8,7 +8,7 @@ Common Properties
 -----------------
 A UserProfile uses the following common properties.
 
-- `Key:string` - The subject, i.e. an identifier that identifies the user. For authenticated users this is the same as the `sub` claim in the [ID token](https://openid.net/specs/openid-connect-core-1_0.html#IDToken) sent to the [Publishous API](API.md).
+- `Key:string` - The subject, i.e. an identifier that identifies the user. For authenticated users this is the same as the `sub` claim in the [ID token](https://openid.net/specs/openid-connect-core-1_0.html#IDToken) sent to the [Publishous API](API).
 - `Title:string` - The display name for the user profile. Usually the user's full name.
 
 
