@@ -5,8 +5,8 @@ Publishous is an open source headless CMS, which is built entirely on Microsoft 
 
 Using an [Azure Cosmos DB Graph](https://docs.microsoft.com/en-us/azure/cosmos-db/graph-introduction) as the main data store gives Publishous native and unique capabilities to link different kinds of content in an intuitive way and provide mechanisms for navigating across the content structure in ways not supported by many other content management systems.
 
-Main Features
-=============
+Design Principles
+=================
 
 The following high-level features are the main drivers for the architecture of Publishous.
 
