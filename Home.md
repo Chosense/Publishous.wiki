@@ -33,4 +33,4 @@ Publishous is built with the following main elements.
 Development Practices
 =====================
 
-The development efforts of Publishous adopt the practices outlined in [this documentation](DevPractices).
+The development efforts of Publishous adopt the practices outlined in [this documentation](Development-Practices).
