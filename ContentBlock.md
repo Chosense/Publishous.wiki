@@ -1,7 +1,7 @@
-Content Block
-=============
+ContentBlock Class
+==================
 
-A Content Block represents a piece of content on a [Page](Page).
+A ContentBlock represents a piece of content on a [Page](Page).
 
 
 Common Properties
