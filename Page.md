@@ -1,5 +1,6 @@
-Page
-====
+Page Class
+==========
+
 A **Page** vertex represents a unit of content contained on a site. It is also responsible for managing versioning.
 
 
