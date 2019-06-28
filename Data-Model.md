@@ -20,6 +20,6 @@ Vertices
 The Publishous data model defines the following vertex model classes. The outgoing edges from each vertex is documented with the vertex.
 - [Site](Site)
 - [Page](Page)
-- [Content Block](ContentBlock)
+- [ContentBlock](ContentBlock)
 - [Blob](Blob)
-- [User Profile](UserProfile)
+- [UserProfile](UserProfile)
