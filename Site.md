@@ -1,5 +1,5 @@
-Site
-====
+Site Class
+==========
 
 A **Site** vertex represents a collection of pages. A site also defines the partition pages contained within the site are stored in. This means that by default, content within a site is stored in the same partition in the database. Sites are also the building blocks for your site structure by leveraging child sites.
 
