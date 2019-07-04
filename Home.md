@@ -29,7 +29,7 @@ Publishous is built with the following main elements.
 - [**Publishous API**](API) - A REST API that handles authorization and  provides access to the data stored in the data storage.
 - [**Publishous Storage**](Storage) - The storage that contains the content stored in *Publishous*.
     - [Data Model](Data-Model) - The data model that represents the data stored in the Publishous data store.
-    - [Publishous.Storage](Publishous.Storage) - A [.NET Standard v2] assembly that provides access to the data store.
+    - [Publishous.Storage](Publishous.Storage) - A [.NET Standard v2](https://github.com/dotnet/standard/blob/master/docs/versions/netstandard2.0.md) assembly that provides access to the data store.
 
 
 Development Practices
