@@ -28,6 +28,8 @@ Publishous is built with the following main elements.
 - [**Publishous CLI**](CLI) - A PowerShell module that facilitates content management automation and scripting.
 - [**Publishous API**](API) - A REST API that handles authorization and  provides access to the data stored in the data storage.
 - [**Publishous Storage**](Storage) - The storage that contains the content stored in *Publishous*.
+    - [Data Model](Data-Model) - The data model that represents the data stored in the Publishous data store.
+    - [Publishous.Storage](Publishous.Storage) - A [.NET Standard v2] assembly that provides access to the data store.
 
 
 Development Practices
