@@ -34,6 +34,11 @@ Returns an array of child sites to the site specified in `idOrKey`.
 
 `POST` /api/v1/Sites
 ------------------
+Creates a new [Site](Site) object with no parent site linkage.
+
+### Body
+The request body must be a JSON document specifying the properties for the [Site](Site) object.
+
 
 `POST` /api/v1/Sites/{idOrKey}/Sites
 ----------------------------------
