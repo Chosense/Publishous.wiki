@@ -22,6 +22,3 @@ Development Practices
 - [Overview](Development-Practices)
 - [Branching Strategy](Branching-Strategy)
 - [Work Item Types](Work-Item-Types)
-- []()
-- []()
-- []()
