@@ -9,9 +9,13 @@ Operations for managing [Site](Site) vertices.
 
 `GET` /api/v1/Sites
 -----------------
+Returns a list of [Site](Site) vertices.
+
 
 `GET` /api/v1/Sites/{idOrKey}
 ---------------------------
+Returns the [Site](Site) vertex with the given `id` or `key`.
+
 
 `GET` /api/v1/Sites/{idOrKey}/Sites
 ---------------------------------
@@ -22,3 +26,7 @@ Operations for managing [Site](Site) vertices.
 `POST` /api/v1/Sites/{idOrKey}/Sites
 ----------------------------------
 
+
+Page Operations
+===============
+Operations for managing [Page](Page) vertices.
