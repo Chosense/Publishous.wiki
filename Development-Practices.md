@@ -11,10 +11,7 @@ Azure DevOps
 ------------
 We are currently working on Publishous in an Azure DevOps project where we have both our backlog, source code and build automation for Publishous. We use Github currenlty only for this wiki.
 
-You can access the Azure DevOps project with the links below.
-- [Feature Backlog](https://dev.azure.com/chosense/Publishous/_backlogs/backlog/Publishous/Features?showParents=true)
-- [Source Code Repo](https://dev.azure.com/chosense/_git/Publishous)
-
+[Click here](https://dev.azure.com/chosense/Publishous) to access the Azure DevOps project for Publishous.
 
 
 Additional Guidance
