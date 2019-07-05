@@ -10,9 +10,11 @@ Common Properties
 -----------------
 A Site uses the following common properties.
 
+- **`Id:string`** - The id of the site. Defaults to a [Guid](https://docs.microsoft.com/dotnet/api/system.guid), but can be set to any value.
 - **`Key:string`** - The key of the site. In case of a root site, the Key represents the host name that is associated with the site. If a site is a child site, the name usually represents the path of the site the site is found at. For instance, you have a root site with `"Key":"intra.company.com"` and a child site to this site with `"Key":"hr"`. Then the child site would be accessible at `http[s]://intra.company.com/hr`.
-- **`Title:string`** - The display name of the site.
+- **`Label:string`** - The name of the vertex type, usually `Site`.
 - **`Partition:string`** - The partition key that will be used for the site vertex and all content associated with the site. The partition key is usually a generated Guid.
+- **`Title:string`** - The display name of the site.
 
 
 Additional Properties
