@@ -12,7 +12,7 @@ We are regularly running into projects that would need some kind of content mana
 
 The answer to this is to use a Headless CMS, which typically just provides an API (usually [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer)) that you use in your application to read and write the content. Some may even ship with content editing features that allow you to log in to an application where you work with your content using just your browser.
 
-As huge fans of Microsoft Azure we set out with the [Publishous Team](/Chosense/Publishous/settings/collaboration) to look for a Headless CMS built on Azure services. We found a few that advertized as being built on Azure, but they were mostly commercial offerings. There's no problem with that - many times a commercial option would be completely fine. But then there are those cases when you for one reason or another cannot use a commercial option, so you either would need to build it from scratch or find an open source option to fit your needs.
+As huge fans of [Microsoft Azure](https://azure.microsoft.com/) we set out with the [Publishous Team](/Chosense/Publishous/settings/collaboration) to look for a Headless CMS built on Azure services. We found a few that advertized as being built on Azure, but they were mostly commercial offerings. There's no problem with that - many times a commercial option would be completely fine. But then there are those cases when you for one reason or another cannot use a commercial option, so you either would need to build it from scratch or find an open source option to fit your needs.
 
 Publishous is that open source alternative when you are looking for a Headless CMS that is natively built on modern Azure services like Azure Functions and Azure Cosmos DB.
 
