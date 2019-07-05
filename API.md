@@ -4,11 +4,6 @@ Publishous.API
 The Publishous API is a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) [Web API](https://en.wikipedia.org/wiki/Web_API) that is used by applications to read and write data to the [Publishous Graph Database](Storage). It is implemented as an Azure Functions application for the [Azure Functions Runtime v2](https://github.com/Azure/azure-functions-host/wiki/Azure-Functions-Runtime-2.0-Overview).
 
 
-Responsibilities
-----------------
-The main responsibilities of the Publishous API can be outlined as:
-
-
 Configuration
 -------------
 The Publishous API application supports the following application settings.
