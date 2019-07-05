@@ -11,6 +11,7 @@ Common Properties
 -----------------
 Each vertex stored in the Publishous database can contain the following common properties.
 - **`Key:string`** - A string that is used to identify the vertex. Can be thought of as a technical name that usually does not contain spaces or special characters.
+- **`Label:string`** - A string that specifies the type of vertex. The value is by default the name of the vertex class.
 - **`Title:string`** - The display name of the vertex. Used for instance when creating links to vertices.
 - **`Partition:string`** - The partition key that defines the partition the vertex will be stored in.
 
