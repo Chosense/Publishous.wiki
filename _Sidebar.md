@@ -14,6 +14,7 @@ Building Blocks
 - [Publishous CLI](CLI)
 - [Publishous API](API)
     - [Operations Reference](API-Operations)
+        - [Site Operations](Site-Operations)
 - [Publishous Storage](Storage)
     - [Data Model](Data-Model)
     - [Publishous.Storage Assembly](Publishous.Storage)
