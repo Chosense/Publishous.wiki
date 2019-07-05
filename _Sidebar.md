@@ -4,6 +4,7 @@ Table of Contents
 Publishous Basics
 -----------------
 - [Overview](Home)
+- [Motivation](Home#motivation)
 - [Design Principles](Home#design-principles)
 
 Building Blocks
