@@ -7,7 +7,7 @@ The Publishous API is a [RESTful](https://en.wikipedia.org/wiki/Representational
 Responsibilities
 ----------------
 The main responsibilities of the Publishous API can be outlined as:
-- 
+
 
 Configuration
 -------------
@@ -21,6 +21,11 @@ The Publishous API application supports the following application settings.
 |`publishous:storage:graph:database`|string|The name of the database to connect to.|`Publishous`|
 |`publishous:storage:graph:graph`|string|The name of the graph in the database to connect to.|`www`|
 |`publishous:storage:graph:key`|string|The key to access the graph with.||
+
+
+API Reference
+-------------
+For details on what operations the Publishous API supports, see [this reference documentation](API-Operations).
 
 
 Debugging Locally
