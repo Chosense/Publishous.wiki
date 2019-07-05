@@ -16,7 +16,7 @@ As huge fans of [Microsoft Azure](https://azure.microsoft.com/) we set out with 
 
 Publishous is that open source alternative when you are looking for a Headless CMS that is natively built on modern Azure services like Azure Functions and Azure Cosmos DB.
 
-You must not forget the fact that we simply love to code, which is one very big driver behind Publishous.
+Also one very big driver behind Publishous is the fact that we simply love to code. Publishous is our _Ode to Code_.
 
 
 Design Principles
