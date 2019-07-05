@@ -31,11 +31,17 @@ Returns an array of child sites to the site specified in `idOrKey`.
 |----|----|-----------|
 |`idOrKey`|`string`|Same as [above](API-Operations#parameters).|
 
+
 `POST` /api/v1/Sites
 ------------------
 
 `POST` /api/v1/Sites/{idOrKey}/Sites
 ----------------------------------
+
+### Parameters
+|Name|Type|Description|
+|----|----|-----------|
+|`idOrKey`|`string`|Same as [above](API-Operations#parameters).|
 
 
 Page Operations
