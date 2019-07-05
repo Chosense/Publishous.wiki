@@ -28,12 +28,8 @@ The `local.settings.json` file will then look something like this:
     "AzureWebJobsStorage": "UseDevelopmentStorage=true",
     "FUNCTIONS_WORKER_RUNTIME": "dotnet",
 
-    "publishous:storage:graph:host": "localhost",
-    "publishous:storage:graph:port": 8901,
-    "publishous:storage:graph:enableSsl": false,
-    "publishous:storage:graph:database": "",
-    "publishous:storage:graph:graph": "",
-    "publishous:storage:graph:key": ""
+    "publishous:storage:graph:host": "...",
+    // Etc...
   }
 }
 ```
