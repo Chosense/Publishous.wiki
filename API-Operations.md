@@ -51,12 +51,15 @@ The request body must be a JSON document specifying the properties for the [Site
 
 `POST` /api/v1/Sites/{idOrKey}/Sites
 ----------------------------------
+Creates a new [Site](Site) vertex as a child site to the site specified in `idOrKey`.
 
 ### Parameters
 |Name|Type|Description|
 |----|----|-----------|
 |`idOrKey`|`string`|Same as [above](API-Operations#parameters).|
 
+### Body
+The request body must be a JSON document specifying the site to create as child site. For details see [above]().
 
 Page Operations
 ===============
