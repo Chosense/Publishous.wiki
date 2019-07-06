@@ -73,3 +73,13 @@ The request body is the same as when [creating new sites](Site-Operations#body),
     "Title": "New Site Title"
 }
 ```
+
+
+`DELETE` /api/v1/Sites/{idOrKey}
+-------------------------------
+Deletes the site specified in `idOrKey`.
+
+### Parameters
+|Name|Type|Description|
+|----|----|-----------|
+|`idOrKey`|`string`|Same as [above](API-Operations#parameters).|
