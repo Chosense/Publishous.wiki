@@ -17,8 +17,10 @@ Building Blocks
     - [Site Operations](Site-Operations)
     - [Page Operations](Page-Operations)
 - [Publishous Storage](Storage)
-    - [Data Model](Data-Model)
     - [Publishous.Storage Assembly](Publishous.Storage)
+- [Data Model](Data-Model)
+    - [Vertices](Vertices)
+    - [Edges](Edges)
 
 
 Development Practices
