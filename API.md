@@ -7,6 +7,7 @@ The Publishous API is a [RESTful](https://en.wikipedia.org/wiki/Representational
 API Reference
 -------------
 This section provides links to detailed information on how to call the Publishous API.
+- [API Methods](API-Methods)
 - [Site Operations](Site-Operations)
 - [Page Operations](Page-Operations)
 
