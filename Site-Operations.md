@@ -54,3 +54,15 @@ Creates a new [Site](Site) vertex as a child site to the site specified in `idOr
 
 ### Body
 The request body must be a JSON document specifying the site to create as child site. For details see [above](API-Operations#body).
+
+
+`PATCH` /api/v1/Sites/{idOrKey}
+-------------------------------
+Updates an existing site. Only the properties specified in the request body will be updated. Properties not specified will remain intact.
+
+### Parameters
+|Name|Type|Description|
+|----|----|-----------|
+|`idOrKey`|`string`|Same as [above](API-Operations#parameters).|
+
+### Body
