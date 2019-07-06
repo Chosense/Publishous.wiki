@@ -20,6 +20,12 @@ Building Blocks
     - [Publishous.Storage Assembly](Publishous.Storage)
 - [Data Model](Data-Model)
     - [Vertices](Vertices)
+        - [Site](Site)
+        - [Page](Page)
+        - [ContentBlock](ContentBlock)
+        - [Blob](Blob)
+        - [Role](Role)
+        - [UserProfile](UserProfile)
     - [Edges](Edges)
 
 
