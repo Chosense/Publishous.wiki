@@ -6,4 +6,5 @@ The Publishous data model defines the following vertex model classes.
 - [Page](Page)
 - [ContentBlock](ContentBlock)
 - [Blob](Blob)
+- [Role](Role)
 - [UserProfile](UserProfile)
