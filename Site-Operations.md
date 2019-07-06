@@ -24,7 +24,7 @@ Returns an array of child sites to the site specified in `idOrKey`.
 ### Parameters
 |Name|Type|Description|
 |----|----|-----------|
-|`idOrKey`|`string`|Same as [above](API-Operations#parameters).|
+|`idOrKey`|`string`|Same as [above](Site-Operations#parameters).|
 
 
 `POST` /api/v1/Sites
@@ -50,7 +50,7 @@ Creates a new [Site](Site) vertex as a child site to the site specified in `idOr
 ### Parameters
 |Name|Type|Description|
 |----|----|-----------|
-|`idOrKey`|`string`|Same as [above](API-Operations#parameters).|
+|`idOrKey`|`string`|Same as [above](Site-Operations#parameters).|
 
 ### Body
 The request body must be a JSON document specifying the site to create as child site. For details see [above](API-Operations#body).
@@ -63,7 +63,7 @@ Updates an existing site. Only the properties specified in the request body will
 ### Parameters
 |Name|Type|Description|
 |----|----|-----------|
-|`idOrKey`|`string`|Same as [above](API-Operations#parameters).|
+|`idOrKey`|`string`|Same as [above](Site-Operations#parameters).|
 
 ### Body
 The request body is the same as when [creating new sites](Site-Operations#body), but you can specify only the properties you want to update. So, for instance the following body will update only the title.
@@ -82,4 +82,4 @@ Deletes the site specified in `idOrKey`.
 ### Parameters
 |Name|Type|Description|
 |----|----|-----------|
-|`idOrKey`|`string`|Same as [above](API-Operations#parameters).|
+|`idOrKey`|`string`|Same as [above](Site-Operations#parameters).|
