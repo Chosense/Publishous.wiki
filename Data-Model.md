@@ -15,12 +15,3 @@ Each vertex stored in the Publishous database can contain the following common p
 - **`Title:string`** - The display name of the vertex. Used for instance when creating links to vertices.
 - **`Partition:string`** - The partition key that defines the partition the vertex will be stored in.
 
-
-Vertices
---------
-The Publishous data model defines the following vertex model classes. The outgoing edges from each vertex is documented with the vertex.
-- [Site](Site)
-- [Page](Page)
-- [ContentBlock](ContentBlock)
-- [Blob](Blob)
-- [UserProfile](UserProfile)
