@@ -66,3 +66,10 @@ Updates an existing site. Only the properties specified in the request body will
 |`idOrKey`|`string`|Same as [above](API-Operations#parameters).|
 
 ### Body
+The request body is the same as when [creating new sites](Site-Operations#body), but you can specify only the properties you want to update. So, for instance the following body will update only the title.
+
+``` JSON
+{
+    "Title": "New Site Title"
+}
+```
