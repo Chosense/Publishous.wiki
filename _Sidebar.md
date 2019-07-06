@@ -13,6 +13,7 @@ Building Blocks
 - [PublishousJS](JSLib)
 - [Publishous CLI](CLI)
 - [Publishous API](API)
+    - [API Methods](API-Methods)
     - [Site Operations](Site-Operations)
     - [Page Operations](Page-Operations)
 - [Publishous Storage](Storage)
