@@ -1,1 +1,1 @@
-This inherits (Site) object model with few modifications to that model.
+This inherits [Site](Site) object model with few modifications to that model.
