@@ -8,9 +8,11 @@ Common Properties
 -----------------
 A page uses the following common properties.
 
-- `Key:string` - The key that identifies the page within the site it belongs to.
-- `Title:string` - The title of the page.
-- `Partition:string` - The partition the page will be stored in. Defaults to the [Site](Site) the page belongs to.
+- **`Id:string`** - The id of the page. Default to a [Guid](https://docs.microsoft.com/en-gb/dotnet/api/system.guid).
+- **`Key:string`** - The key that identifies the page within the site it belongs to. The key is also normally used in the URL to represent the page.
+- **`Label:string`** - The name of the vertex, usually `Page`.
+- **`Partition:string`** - The partition the page will be stored in. Defaults to the [Site](Site) the page belongs to.
+- **`Title:string`** - The title of the page.
 
 
 Additional Properties
