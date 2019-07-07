@@ -10,7 +10,7 @@ Publishous Basics
 Building Blocks
 ---------------
 - [Publishous.Client](Client)
-    - [Site](Site)
+    - [Site](Client-Site)
 - [PublishousJS](JSLib)
 - [Publishous CLI](CLI)
 - [Publishous API](API)
