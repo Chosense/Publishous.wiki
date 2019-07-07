@@ -1,1 +1,1 @@
-# .NET Core Site class
+This inherits (Site) object model with few modifications to that model.
