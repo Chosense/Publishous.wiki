@@ -19,8 +19,8 @@ Additional Properties
 ---------------------
 A Page object also defines the following additional properties.
 
-- `Locale:string` - The locale for the content of the page. If not specified, the [site's](Site) default locale is used.
-- `Version:string` - The current version of the page. Follows the [Semantic Versioning](https://semver.org/) syntax.
+- **`Locale:string`** - The locale for the content of the page. If not specified, the [site's](Site) default locale is used.
+- **`Version:string`** - The current version of the page. Follows the [Semantic Versioning](https://semver.org/) syntax.
 
 
 Edges
