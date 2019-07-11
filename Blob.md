@@ -3,6 +3,8 @@ Blob Class
 
 Represents the metadata of a binary file or attachment. The binary data is **not** stored as properties in the vertex, but in the configured blob store. This is in order to save request units (RU) in the Cosmos DB graph database.
 
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) -> [EntityBase](EntityBase) -> Blob
+
 
 Common Properties
 -----------------

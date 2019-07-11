@@ -3,6 +3,8 @@ User Profile Class
 
 A UserProfile vertex represents a user that is accessing the content stored in Publishous. A user profile can represent both identified and anonymous users.
 
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) -> [EntityBase](EntityBase) -> UserProfile
+
 
 Common Properties
 -----------------

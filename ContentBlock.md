@@ -3,18 +3,13 @@ ContentBlock Class
 
 A ContentBlock represents a piece of content on a [Page](Page).
 
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) -> [EntityBase](EntityBase) -> ContentBlock
 
 Common Properties
 -----------------
-A ContentBlock uses the following common properties.
+A ContentBlock defines the following properties.
 
-- `Key:string` - The key that identifies the type of the content. Can be a MIME type or a type name.
-- `Partition:string` - The partition the content block will be stored in. Defaults to the [Page](Page) the content block is associated with.
-
-
-Additional Properties
----------------------
-A content block also defines the following additional properties.
-
-- `Content:object` - The content of the block.
+- `Id:string` - The id of the content block.
+- `ContentType:`[`ContentType`](ContentType) - The type of content contained in the content block.
+- `Content:string` - The string content of the content block.
 

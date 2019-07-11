@@ -10,11 +10,10 @@ Note that all content is stored as JSON documents in the [graph database](Storag
 Objects
 -------
 - [**`EntityBase`**](EntityBase) - The base class for all objects.
-- [**`NamedEntityBase`**](NamedEntity) - The base class for named objects.
 - [**`Site`**](Site) - Sites are used as containers for pages. Sites are also the primary means for scaling by providing the partitioning information for data.
 - [**`Page`**](Page) - A page represents a unit of content that is viewed in a user's browser.
 - [**`ContentBlock`**](ContentBlock) - Represents a piece of content on a [Page](Page).
-- [**`Blob`**](Blob) - 
-- [**`Role`**](Role) - 
-- [**`UserProfile`**](UserProfile) - 
+- [**`Blob`**](Blob) - A BLOB (Binary Large OBject) is a file that is stored as an attachment in a [ContentBlock](ContentBlock) on a [Page](Page).
+- [**`Role`**](Role) - A role represents a group of users and enables role based security in Publishous.
+- [**`UserProfile`**](UserProfile) - Identifies both anonymous and authenticated users.
 
