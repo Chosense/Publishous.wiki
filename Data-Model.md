@@ -1,17 +1,20 @@
 Publishous Data Model
 =====================
-The content stored in the Publishous data store is stored as **vertices** that are connected to other vertices through **edges**. Vertices represent different kinds of content stored in Publishous. This document describes the main vertices and edges used by Publishous.
+Publishous uses a set of object to structure the data stored in the database. The objects have a built-in relationship that build the structure.
 
-The name of the vertices and edges described below are also used as the label values for the respective vertex and edge.
+Both objects and relationships between the objects can be extended further through the [Publishous API](API) to better suit your needs.
 
-Note that all content is stored as JSON documents in the graph database. The [JSON spec](https://jsonrpc.org/historical/json-rpc-1-1-alt.html#service-procedure-and-parameter-names) defines that all attribute names are case sensitive, so the properties defined in this document are also case sensitive.
+Note that all content is stored as JSON documents in the [graph database](Storage). The [JSON spec](https://jsonrpc.org/historical/json-rpc-1-1-alt.html#service-procedure-and-parameter-names) defines that all attribute names are case sensitive, so the properties defined in this document are also case sensitive.
 
 
-Common Properties
------------------
-Each vertex stored in the Publishous database can contain the following common properties.
-- **`Key:string`** - A string that is used to identify the vertex. Can be thought of as a technical name that usually does not contain spaces or special characters.
-- **`Label:string`** - A string that specifies the type of vertex. The value is by default the name of the vertex class.
-- **`Title:string`** - The display name of the vertex. Used for instance when creating links to vertices.
-- **`Partition:string`** - The partition key that defines the partition the vertex will be stored in.
+Objects
+-------
+- [**`EntityBase`**](EntityBase) - The base class for all objects.
+- [**`NamedEntityBase`**](NamedEntity) - The base class for named objects.
+- [**`Site`**](Site) - Sites are used as containers for pages. Sites are also the primary means for scaling by providing the partitioning information for data.
+- [**`Page`**](Page) - A page represents a unit of content that is viewed in a user's browser.
+- [**`ContentBlock`**](ContentBlock) - Represents a piece of content on a [Page](Page).
+- [**`Blob`**](Blob) - 
+- [**`Role`**](Role) - 
+- [**`UserProfile`**](UserProfile) - 
 
