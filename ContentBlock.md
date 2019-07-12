@@ -3,7 +3,7 @@ ContentBlock Class
 
 A ContentBlock represents a piece of content on a [Page](Page).
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) -> [EntityBase](EntityBase) -> ContentBlock
+Inheritance [EntityBase](EntityBase) -> ContentBlock
 
 Common Properties
 -----------------

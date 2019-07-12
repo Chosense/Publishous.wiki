@@ -16,4 +16,5 @@ Objects
 - [**`Blob`**](Blob) - A BLOB (Binary Large OBject) is a file that is stored as an attachment in a [ContentBlock](ContentBlock) on a [Page](Page).
 - [**`Role`**](Role) - A role represents a group of users and enables role based security in Publishous.
 - [**`UserProfile`**](UserProfile) - Identifies both anonymous and authenticated users.
+- [**`Tag`**](Tag) - Enables tagging of content.
 
